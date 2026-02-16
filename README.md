@@ -108,8 +108,8 @@ I am open to:
 
 ## 📫 Connect With Me
 
-- 📧 Email: your.email@example.com
-- 🔗 LinkedIn: https://linkedin.com/in/yourprofile
+- 📧 Email: Tommy122456@hotmail.co.uk
+- 🔗 LinkedIn: [https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/thomas-millar-00a896234/)
 - 🌍 Location: United Kingdom
 
 ---
